@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "1234",
+      "roleId": 1
+    },
+    {
+      "id": 2,
+      "username": "user",
+      "password": "1234",
+      "roleId": 2
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "Admin"
+    },
+    {
+      "id": 2,
+      "name": "User"
+    }
+  ],
+  "permissions": [
+    {
+      "id": 1,
+      "roleId": 1,
+      "canEdit": true,
+      "canDelete": true
+    },
+    {
+      "id": 2,
+      "roleId": 2,
+      "canEdit": false,
+      "canDelete": false
+    }
+  ]
+}
